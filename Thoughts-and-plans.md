@@ -1,0 +1,3 @@
+- attempt to include MediaPipe for tracking signs and learning from them.
+- use that data to generate an avatar using Synthesia?
+- build full project using Kotlin
